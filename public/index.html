@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BoardingPoint | Rooms near DOrSU</title>
+    <link rel="icon" href="media/mark.svg" />
+    <link rel="stylesheet" href="css/main.css" />
+    <script type="module" src="js/controller.js"></script>
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="wrap bar">
+        <a href="index.html" class="wordmark"
+          ><img src="media/mark.svg" alt="" />Boarding<span>Point</span></a
+        >
+        <nav>
+          <a href="index.html">Browse rooms</a
+          ><a href="listing.html" class="post">+ List a room</a
+          ><a class="button account" href="account.html">Log in</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="wrap intro">
+          <img
+            class="coast"
+            src="media/mati.svg"
+            alt="Illustration of seaside homes in Mati"
+          />
+          <div class="copy">
+            <strong class="eyebrow">DOrSU &nbsp; / &nbsp; Mati City</strong>
+            <h1>Find a room <em>near campus.</em></h1>
+            <p>Your starting point for finding one.</p>
+          </div>
+        </div>
+      </section>
+      <div class="wrap layout">
+        <form id="search-form" class="search" novalidate>
+          <label
+            >Search rooms<input
+              type="search"
+              id="search-input"
+              name="query"
+              placeholder="Name or barangay"
+              maxlength="60"
+          /></label>
+          <label
+            >Max room rent (₱)<input
+              type="number"
+              id="max-rent"
+              name="maxRent"
+              min="0"
+              step="1"
+              placeholder="Any budget"
+          /></label>
+          <label
+            >Sort by<select name="sort">
+              <option value="">Newest first</option>
+              <option value="monthlyRent">Lowest rent</option>
+              <option value="distanceToCampusKm">Nearest</option>
+            </select></label
+          >
+          <button class="button">Search</button>
+          <button type="reset" class="link">Reset</button>
+          <p class="error" role="alert"></p>
+        </form>
+        <div class="columns">
+          <section class="results" id="rooms">
+            <div class="bar">
+              <h2>Rooms for rent</h2>
+              <span class="search__count" role="status"></span>
+            </div>
+            <ul class="results__list"></ul>
+          </section>
+          <aside class="detail" id="detail-panel" tabindex="-1"></aside>
+        </div>
+        <details class="guide">
+          <summary>How to use BoardingPoint · Audio guide</summary>
+          <audio controls preload="none" src="media/guide.mp3"></audio>
+          <p>
+            Search by name or barangay. Enter the maximum rent for the whole
+            room. Select a room and enter the number of people sharing it,
+            including yourself. Turn on daily fare to include two rides for each
+            of twenty-two school days.
+          </p>
+        </details>
+      </div>
+    </main>
+    <footer>
+      BoardingPoint · ITPFE 1 · DOrSU Mati &nbsp; / &nbsp; Classroom demo.
+      Sample listings and illustrations only.
+    </footer>
+  </body>
+</html>
