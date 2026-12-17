@@ -1,4 +1,4 @@
-import { calculateCostPerHead } from "./logic.js";
+import { calculateCostPerHead } from "./js/logic.js";
 
 export const state = {
   listings: [],
