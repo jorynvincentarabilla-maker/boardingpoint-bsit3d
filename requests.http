@@ -1,0 +1,56 @@
+@baseUrl = http://127.0.0.1:4000/api
+
+### Register demo owner
+# @name register
+POST {{baseUrl}}/auth/register
+Content-Type: application/json
+
+{"email":"owner@mati.test","password":"SampleRoom22!"}
+
+### Get current session
+GET {{baseUrl}}/auth/me
+
+### List rooms
+GET {{baseUrl}}/listings
+
+### Create room
+# @name create
+POST {{baseUrl}}/listings
+Content-Type: application/json
+
+{
+  "name":"Test Room",
+  "barangay":"Sainz",
+  "monthlyRent":2500,
+  "distanceToCampusKm":0.8,
+  "maxOccupants":4,
+  "utilitiesIncluded":true,
+  "estimatedUtilities":{"electricity":0,"water":0,"internet":0},
+  "fareOneWay":25,
+  "amenities":["Wi-Fi"]
+}
+
+### Get room
+GET {{baseUrl}}/listings/{{create.response.body.id}}
+
+### Update room
+PUT {{baseUrl}}/listings/{{create.response.body.id}}
+Content-Type: application/json
+
+{
+  "name":"Updated Test Room",
+  "barangay":"Sainz",
+  "monthlyRent":2600,
+  "distanceToCampusKm":0.8,
+  "maxOccupants":4,
+  "utilitiesIncluded":true,
+  "estimatedUtilities":{"electricity":0,"water":0,"internet":0},
+  "fareOneWay":25,
+  "amenities":["Wi-Fi"]
+}
+
+### Delete room
+DELETE {{baseUrl}}/listings/{{create.response.body.id}}
+
+### Log out
+POST {{baseUrl}}/auth/logout

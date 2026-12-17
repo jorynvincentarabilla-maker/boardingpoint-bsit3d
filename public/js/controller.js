@@ -1,10 +1,10 @@
-import accountView from "./views/AccountView.js";
+import accountView from "../AccountView.js";
 import * as model from "./model.js";
 import { validateListing } from "./logic.js";
-import searchView from "./views/SearchView.js";
-import resultsView from "./views/ResultsView.js";
-import detailView from "./views/DetailView.js";
-import formView from "./views/FormView.js";
+import searchView from "../SearchView.js";
+import resultsView from "../ResultsView.js";
+import detailView from "../DetailView.js";
+import formView from "../FormView.js";
 
 const params = new URLSearchParams(location.search);
 const id = params.get("id");
