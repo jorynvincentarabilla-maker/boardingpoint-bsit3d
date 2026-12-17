@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BoardingPoint | Log in</title>
+    <link rel="icon" href="media/mark.svg" />
+    <link rel="stylesheet" href="css/main.css" />
+    <script type="module" src="js/controller.js"></script>
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="wrap bar">
+        <a href="index.html" class="wordmark"
+          ><img src="media/mark.svg" alt="" />Boarding<span>Point</span></a
+        >
+        <nav>
+          <a href="index.html">Browse rooms</a
+          ><a href="listing.html" class="post">+ List a room</a
+          ><a class="button account" href="account.html">Log in</a>
+        </nav>
+      </div>
+    </header>
+    <main class="wrap narrow">
+      <a href="index.html">← All rooms</a>
+      <h1>Log in</h1>
+      <form method="post" id="account-form" class="fields" novalidate>
+        <label class="wide"
+          >Email<input
+            type="email"
+            name="email"
+            autocomplete="email"
+            maxlength="120"
+            required /></label
+        ><label class="wide"
+          >Password<input
+            type="password"
+            name="password"
+            minlength="8"
+            maxlength="64"
+            autocomplete="current-password"
+            required /></label
+        ><small class="wide">Use 8–64 characters.</small>
+        <p class="wide error" role="alert"></p>
+        <button class="button wide">Log in</button
+        ><a class="wide switch" href="account.html?register"
+          >Create an account</a
+        >
+      </form>
+    </main>
+    <footer>
+      BoardingPoint · ITPFE 1 · DOrSU Mati &nbsp; / &nbsp; Classroom demo.
+      Sample listings and illustrations only.
+    </footer>
+  </body>
+</html>
