@@ -1,4 +1,5 @@
 import express from "express";
+import { join } from "node:path";
 import listings from "./server/listings.js";
 import session from "express-session";
 import auth from "./server/auth.js";
@@ -6,11 +7,12 @@ const secret = process.env.SESSION_SECRET;
 if (!secret || secret.length < 32)
   throw new Error("Use a random SESSION_SECRET of at least 32 characters.");
 const app = express();
+const publicDir = join(import.meta.dirname, "public");
 app.use((req, res, next) => {
   console.log(req.method, req.path);
   next();
 });
-app.use(express.static("public"));
+app.use(express.static(publicDir));
 app.use(express.json({ limit: "12kb" }));
 app.use("/api", (req, res, next) => {
   res.set("Cache-Control", "no-store");
