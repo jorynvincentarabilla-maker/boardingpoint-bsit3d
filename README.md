@@ -7,9 +7,9 @@ Compare sample rooms around DOrSU Mati, split monthly costs and manage your own 
 ## Project team
 
 - [Joryn Vincent S. Arabilla](https://github.com/jorynvincentarabilla-maker) — Team leader
-- Jarelt Rallos
+- [Jarelt Rallos](https://github.com/rallosjarelt29)
 - [Joshua Vic Pascual](https://github.com/Joshua28-2003)
-- Christian Magbasa
+- [Christian Magbasa](https://github.com/christianmagbasa2004-commits)
 - Miko Lipomano
 
 ## Run locally
