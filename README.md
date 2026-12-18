@@ -10,7 +10,7 @@ Compare sample rooms around DOrSU Mati, split monthly costs and manage your own 
 - [Jarelt Rallos](https://github.com/rallosjarelt29)
 - [Joshua Vic Pascual](https://github.com/Joshua28-2003)
 - [Christian Magbasa](https://github.com/christianmagbasa2004-commits)
-- Miko Lipomano
+- [Miko Lipomano](https://github.com/mikolipomano9-commits)
 
 ## Run locally
 
