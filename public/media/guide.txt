@@ -1,0 +1,1 @@
+Search by name or barangay. Enter the maximum rent for the whole room. Select a room and enter the number of people sharing it, including yourself. Turn on daily fare to include two rides for each of twenty two school days.
