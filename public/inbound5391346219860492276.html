@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BoardingPoint | List a room</title>
+    <link rel="icon" href="media/mark.svg" />
+    <link rel="stylesheet" href="css/main.css" />
+    <script type="module" src="js/controller.js"></script>
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="wrap bar">
+        <a href="index.html" class="wordmark"
+          ><img src="media/mark.svg" alt="" />Boarding<span>Point</span></a
+        >
+        <nav>
+          <a href="index.html">Browse rooms</a
+          ><a href="listing.html" class="post">+ List a room</a
+          ><a class="button account" href="account.html">Log in</a>
+        </nav>
+      </div>
+    </header>
+    <main class="wrap narrow">
+      <a href="index.html">← All rooms</a>
+      <h1>List a room</h1>
+      <form method="post" id="listing-form" class="fields" novalidate>
+        <label
+          >Property name<input
+            name="name"
+            type="text"
+            minlength="2"
+            maxlength="70"
+            required
+        /></label>
+        <label
+          >Barangay<input
+            name="barangay"
+            type="text"
+            minlength="2"
+            maxlength="60"
+            required
+        /></label>
+        <label
+          >Monthly room rent (₱)<input
+            name="monthlyRent"
+            type="number"
+            min="1"
+            max="1000000"
+            required
+        /></label>
+        <label
+          >Maximum occupants<input
+            name="maxOccupants"
+            type="number"
+            min="1"
+            max="30"
+            required
+        /></label>
+        <label
+          >Distance to campus (km)<input
+            name="distanceToCampusKm"
+            type="number"
+            min="0"
+            max="500"
+            step="0.1"
+            required
+        /></label>
+        <label
+          >One-way fare (₱)<input
+            name="fareOneWay"
+            type="number"
+            min="0"
+            max="5000"
+            required
+        /></label>
+        <label class="wide check"
+          ><input type="checkbox" name="utilitiesIncluded" /> Utilities included
+          in rent</label
+        >
+        <p class="wide">Estimated monthly utilities for the whole room</p>
+        <label
+          >Electricity (₱)<input
+            name="electricity"
+            type="number"
+            min="0"
+            max="100000"
+            value="0"
+            required
+        /></label>
+        <label
+          >Water (₱)<input
+            name="water"
+            type="number"
+            min="0"
+            max="100000"
+            value="0"
+            required
+        /></label>
+        <label
+          >Internet (₱)<input
+            name="internet"
+            type="number"
+            min="0"
+            max="100000"
+            value="0"
+            required /></label
+        ><label class="wide"
+          >Amenities (optional, comma-separated)<input
+            name="amenities"
+            maxlength="140"
+            placeholder="Kitchen, Wi-Fi, study area"
+        /></label>
+        <p role="alert" class="wide error"></p>
+        <button class="button wide">Save listing</button>
+      </form>
+    </main>
+    <footer>
+      BoardingPoint · ITPFE 1 · DOrSU Mati &nbsp; / &nbsp; Classroom demo.
+      Sample listings and illustrations only.
+    </footer>
+  </body>
+</html>
