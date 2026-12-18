@@ -14,14 +14,18 @@ Compare sample rooms around DOrSU Mati, split monthly costs and manage your own 
 
 ## Run locally
 
-Use Node.js 22.13 or later with npm. In the folder containing package.json, run these commands in order. The first step needs npm registry access.
+## Run locally
 
-```sh
-npm ci
-npm run setup
-npm run seed
-npm test
-npm start
+Use Node.js 22.13 or later with npm. In the folder containing `package.json`, run these commands in order. The first step needs npm registry access.
+
+**Windows PowerShell** (use `npm.cmd` if script execution policy blocks plain `npm`):
+
+```powershell
+npm.cmd ci
+npm.cmd run setup
+npm.cmd run seed
+npm.cmd test
+npm.cmd start
 ```
 
 Open http://127.0.0.1:4000. Use Ctrl+C to stop the app. On later runs use npm start. Use npm run dev for automatic restarts during development. The form and API need Express, so opening the HTML file directly will not work.
@@ -37,7 +41,7 @@ The setup script generates a private session secret once. The database lives in 
 
 - Use the setup and demo walkthrough in docs/BoardingPoint-Documentation.pdf. The editable copy is next to it.
 - Read docs/EXPLAIN.md while tracing the app. Compare commits with git log --oneline --decorate. Use git show activity-3:public/js/controller.js to see the exact code at a milestone.
-- Run npm test. It uses a separate temporary database for the API checks. The manual REST Client examples in requests.http use a real local demo database. Keep cookies enabled and run the requests in order on a fresh seed.
+- Run `npm.cmd test` (Windows PowerShell) or `npm test` (macOS/Linux/CMD). It uses a separate temporary database for the API checks. The manual REST Client examples in requests.http use a real local demo database. Keep cookies enabled and run the requests in order on a fresh seed.
 - AI_LOG.md discloses the AI-assisted changes. docs/REVIEW.md records the review. All sample dates, properties, prices and illustrations are for practice.
 
 ## Restore history from the download
